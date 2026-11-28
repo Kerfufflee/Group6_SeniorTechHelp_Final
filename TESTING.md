@@ -1,31 +1,35 @@
-# Testing the starter
+# Testing the appointment website
 
-## Manual tests for your group
+## Checks performed during creation
 
-These are planned tests. Record the actual results after trying the extracted website in your own browser. Do not mark them passed without checking them.
+JavaScript syntax, local file links, label/control associations, and the form's JavaScript behavior were checked. Behavior checks use a small simulated document, not a web browser. They cover meeting-type fields, demo summaries, invalid entries, future-time checks, clearing, and page resets. The ZIP is extracted and checked before delivery.
+
+Visual browser testing, native date/email validation, and keyboard/screen-reader testing still need to be performed on your own computer. The planned manual tests below are not recorded as passed.
+
+## Manual checks for the group
+
+Use made-up information such as Pat Example, +1 (202) 555-0147, and pat@example.com. Choose a future date.
 
 | Task | Expected result | Actual result | Pass/fail |
 | --- | --- | --- | --- |
-| Extract ZIP and open index.html | Home page opens with styles | To record | Not run |
-| Use all navigation links on all three pages | Correct page opens with no missing files | To record | Not run |
-| Add income $500 and expense $40 | Income $500, expenses $40, balance $460 | To record | Not run |
-| Remove the $40 expense | Expenses $0 and balance $500 | To record | Not run |
-| Submit a missing description or amount | Browser or page asks for valid input; no new row | To record | Not run |
-| Submit a description containing only spaces | Page asks for a description; no new row | To record | Not run |
-| Enter a negative, zero, or three-decimal tracker amount | Invalid amount is rejected | To record | Not run |
-| Add incomes $0.10 and $0.20 | Income total is exactly $0.30 | To record | Not run |
-| Budget income $1500; costs $700/$200/$100/$50 | Expenses $1050, remaining $450 | To record | Not run |
-| Change housing in the previous budget to $1200 | Expenses $1550, over budget by $50 | To record | Not run |
-| Budget income $100; costs $100/$0/$0/$0 | Balanced budget, $0 remaining | To record | Not run |
-| Budget all amounts $0 | Accepted, with $0 expenses and $0 remaining | To record | Not run |
-| Enter a blank or negative budget amount | Invalid amount is rejected | To record | Not run |
-| Reload, navigate away, and return using Back | Temporary inputs and results reset | To record | Not run |
-| Navigate forms and buttons with Tab and Enter | Controls can be used without a mouse | To record | Not run |
-| Resize to a narrow window | Text remains readable; transaction table can scroll if needed | To record | Not run |
-| Open the website with internet disconnected | All pages still work using local files | To record | Not run |
+| Extract the ZIP and double-click index.html | Home opens with styling and no installation | To record | Not run |
+| Follow each navigation link on all three pages | Correct local page opens, active page is marked | To record | Not run |
+| Create an in-person demo request | Summary shows the entered details and explains that a location would be arranged | To record | Not run |
+| Create a phone demo request | Summary shows Phone call; no email is required | To record | Not run |
+| Select online video meeting | Email field appears and is required | To record | Not run |
+| Submit a video request with a valid example email | Summary includes the email; no email is actually sent | To record | Not run |
+| Switch from video to phone | Email field hides and no longer blocks submission | To record | Not run |
+| Submit an empty required field or invalid email | Form asks for a valid value and shows no new summary | To record | Not run |
+| Enter only spaces for name or help description | Page displays a clear error | To record | Not run |
+| Enter letters, too few digits, or only symbols as a phone number | Page asks for a valid phone number | To record | Not run |
+| Choose a past date or an earlier time today | Request is rejected; a future date/time is requested | To record | Not run |
+| Edit an input after creating a demo request | Old summary hides until a new request is created | To record | Not run |
+| Click Clear form | Inputs and summary reset; focus returns to the name | To record | Not run |
+| Reload or leave and return using Back | Temporary form and confirmation reset | To record | Not run |
+| Open FAQs with keyboard and mouse | Answers expand and collapse | To record | Not run |
+| Use Tab/Enter through navigation and form | Focus is visible and controls are usable | To record | Not run |
+| Complete a request with a screen reader | Labels and status messages are understandable; focus moves to summary | To record | Not run |
+| Resize to a narrow window and zoom to 200% | Text, navigation, and controls stay readable and usable | To record | Not run |
+| Open the extracted site without internet access | Pages and demo form work with local files | To record | Not run |
 
-Take readable screenshots of the home page, a populated tracker, a calculated budget, and an input error for your assignment evidence.
-
-## Checks performed while creating the starter
-
-JavaScript syntax, HTML file references, form-label associations, and calculation logic were checked. The logic checks use a small simulated document rather than a web browser. Interactive browser testing and visual inspection were not available in the build environment, so complete the manual checks above on your own computer.
+Record your real results and capture screenshots of all three pages, a completed demo request, and a validation error for the assignment.

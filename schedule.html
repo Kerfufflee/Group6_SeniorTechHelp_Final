@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Schedule an Appointment | Senior Tech Help</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="schedule.js" defer></script>
+</head>
+<body>
+  <!-- Member 2: Appointment form and demo confirmation. -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header>
+    <h1>Senior Tech Help</h1>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="schedule.html" aria-current="page">Schedule an Appointment</a>
+      <a href="help.html">Appointment Information</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <h2>Schedule an Appointment</h2>
+    <p>Choose how you would like to meet and tell us what you need help with.</p>
+    <p class="note">This is a classroom demo. Use made-up contact details. Your request stays on this page and is cleared when you leave or reload it. Nothing is sent or booked.</p>
+    <noscript><p class="note">Enable JavaScript in your browser to try the appointment form.</p></noscript>
+
+    <section aria-labelledby="form-heading">
+      <h3 id="form-heading">Your appointment details</h3>
+      <p>Fields marked “required” must be completed.</p>
+      <form id="appointment-form" autocomplete="off">
+        <label for="customer-name">Your name (required)</label>
+        <input id="customer-name" name="customer-name" type="text" maxlength="80" required>
+
+        <label for="phone">Phone number (required)</label>
+        <input id="phone" name="phone" type="tel" inputmode="tel" maxlength="25" aria-describedby="phone-help" required>
+        <p id="phone-help">Enter the full phone number, including the area code.</p>
+
+        <label for="meeting-type">How would you like to meet? (required)</label>
+        <select id="meeting-type" name="meeting-type" required>
+          <option value="">Choose a meeting type</option>
+          <option value="in-person">In person</option>
+          <option value="phone">Phone call</option>
+          <option value="video">Online video meeting</option>
+        </select>
+        <p id="meeting-help" role="status">Choose the option that is most comfortable for you.</p>
+
+        <div id="email-field" hidden>
+          <label for="email">Email address (required for an online video meeting)</label>
+          <input id="email" name="email" type="email" maxlength="120" aria-describedby="email-help" disabled>
+          <p id="email-help">A real service would use this address to send a meeting link. This demo sends no email.</p>
+        </div>
+
+        <label for="appointment-date">Preferred date (required)</label>
+        <input id="appointment-date" name="appointment-date" type="date" required>
+
+        <label for="appointment-time">Preferred time (required)</label>
+        <select id="appointment-time" name="appointment-time" aria-describedby="time-help" required>
+          <option value="">Choose a time</option>
+          <option value="09:00">9:00 AM</option>
+          <option value="10:00">10:00 AM</option>
+          <option value="11:00">11:00 AM</option>
+          <option value="13:00">1:00 PM</option>
+          <option value="14:00">2:00 PM</option>
+          <option value="15:00">3:00 PM</option>
+        </select>
+        <p id="time-help">These are example times, not live availability. Times use your device's local time.</p>
+
+        <label for="problem">What do you need help with? (required)</label>
+        <textarea id="problem" name="problem" rows="4" maxlength="500" aria-describedby="problem-help" required></textarea>
+        <p id="problem-help">For example: “I need help making video calls on my tablet.” Do not enter passwords or payment information.</p>
+
+        <button id="submit-request" type="submit" disabled>Create demo request</button>
+        <button id="clear-form" class="secondary" type="button">Clear form</button>
+      </form>
+      <p id="appointment-status" class="message" role="status" aria-live="polite"></p>
+    </section>
+
+    <section id="confirmation" aria-labelledby="confirmation-heading" tabindex="-1" hidden>
+      <h2 id="confirmation-heading">Your demo appointment request</h2>
+      <p class="note">No real appointment has been booked. No message has been sent. Please review your example details below.</p>
+      <dl>
+        <dt>Name</dt><dd id="summary-name"></dd>
+        <dt>Phone number</dt><dd id="summary-phone"></dd>
+        <dt>Meeting type</dt><dd id="summary-type"></dd>
+        <dt id="summary-email-label" hidden>Email address</dt><dd id="summary-email" hidden></dd>
+        <dt>Preferred date</dt><dd id="summary-date"></dd>
+        <dt>Preferred time</dt><dd id="summary-time"></dd>
+        <dt>Help requested</dt><dd id="summary-problem"></dd>
+      </dl>
+      <p id="next-step"></p>
+      <p>To change a detail, edit the form above and create the demo request again.</p>
+      <a href="help.html">Read how to prepare for your appointment</a>
+    </section>
+  </main>
+
+  <footer><p>Senior Tech Help — Class Project Demo</p></footer>
+</body>
+</html>
