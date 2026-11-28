@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Monthly Budget | Simple Finance Tracker</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="budget.js" defer></script>
+</head>
+<body>
+  <!-- Member 3: Budget page / calculations -->
+  <header>
+    <h1>Simple Finance Tracker</h1>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="tracker.html">Finance Tracker</a>
+      <a href="budget.html" aria-current="page">Budget</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Monthly Budget</h2>
+    <p>Enter an example monthly income and plan how much to spend in each category.</p>
+    <p class="note">Practice demo: entries reset when you leave or reload this page. This budget is separate from the Finance Tracker.</p>
+
+    <section aria-labelledby="budget-form-heading">
+      <h3 id="budget-form-heading">Make a budget</h3>
+      <p>All amounts are in US dollars. Enter 0 for a category you do not use.</p>
+      <form id="budget-form" autocomplete="off">
+        <div class="field-grid">
+          <div class="field">
+            <label for="monthly-income">Monthly income ($)</label>
+            <input type="number" id="monthly-income" name="monthly-income" min="0" max="1000000" step="0.01" value="0" required>
+          </div>
+          <div class="field">
+            <label for="housing">Housing ($)</label>
+            <input type="number" id="housing" name="housing" min="0" max="1000000" step="0.01" value="0" required>
+          </div>
+          <div class="field">
+            <label for="food">Food ($)</label>
+            <input type="number" id="food" name="food" min="0" max="1000000" step="0.01" value="0" required>
+          </div>
+          <div class="field">
+            <label for="transportation">Transportation ($)</label>
+            <input type="number" id="transportation" name="transportation" min="0" max="1000000" step="0.01" value="0" required>
+          </div>
+          <div class="field">
+            <label for="other">Other ($)</label>
+            <input type="number" id="other" name="other" min="0" max="1000000" step="0.01" value="0" required>
+          </div>
+        </div>
+        <button type="submit">Calculate budget</button>
+      </form>
+      <p id="budget-message" class="message" role="status"></p>
+    </section>
+
+    <section aria-labelledby="budget-summary-heading">
+      <h3 id="budget-summary-heading">Budget summary</h3>
+      <div class="summary">
+        <p>Total planned expenses: <strong id="planned-expenses">$0.00</strong></p>
+        <p>Remaining budget: <strong id="remaining-budget">$0.00</strong></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Class project demo — use fictional information.</p>
+  </footer>
+</body>
+</html>
