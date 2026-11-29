@@ -1,0 +1,12 @@
+# Contributions and Credits
+
+## Team Member Contributions
+- **Ricardo Padilla:** Built `index.html` (homepage structure, hero image integration, service overview) and contributed to `styles.css`.
+- **Gurpartap Singh:** Built `schedule.html` and `schedule.js` (appointment request form, conditional email field logic, input validation, and confirmation summary) and contributed to `styles.css`.
+- **Noah Lew:** Built `help.html` (meeting format explanations, preparation checklist, and interactive FAQ accordions) and contributed to `styles.css`.
+- **Yusuf Jilani:** Built `about.html` (team background, purpose, and support approach) and contributed to `styles.css`.
+- **All Members:** Collaborated on `styles.css` for shared layout, typography, accessibility, and responsive styling.
+
+## Media & Tool Credits
+- **Illustrations (`images/`):** Custom illustrations created for the Senior Tech Help demonstration website.
+- **AI Assistance Disclosure:** AI assistance was used for code review, responsive CSS border sizing for the homepage image, and formatting project documentation (`README.md` and `CONTRIBUTIONS.md`).
