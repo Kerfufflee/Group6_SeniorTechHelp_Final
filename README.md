@@ -7,7 +7,7 @@
 - **Ricardo Padilla** — `index.html`, `styles.css`
 - **Gurpartap Singh** — `schedule.html`, `schedule.js`, `styles.css`
 - **Noah Lew** — `help.html`, `styles.css`
-- **Yusuf Jilani** — `about.html`, `styles.css`
+- **Yusuf Jilani** — `about.html`, `styles.css`, `database`
 
 ## Purpose
 Senior Tech Help is an accessible, easy-to-navigate demonstration website designed to help older adults request technology assistance for phones, tablets, and computers through an in-person visit, phone call, or online video meeting.
