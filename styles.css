@@ -43,3 +43,32 @@ footer { border-top: 1px solid #aaa; }
   nav { display: block; }
   nav a { display: block; }
 }
+
+.hero-image {
+  margin: 24px auto;
+  max-width: 600px;
+  padding: 8px;
+  background: white;
+  border: 3px solid #18577e;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  box-sizing: border-box;
+}
+.hero-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+@media (max-width: 600px) {
+  .hero-image {
+    margin: 16px auto;
+    padding: 6px;
+    border-width: 2px;
+  }
+  .hero-image img {
+    max-height: 260px;
+  }
+}
