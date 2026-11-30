@@ -29,5 +29,11 @@ No server, database, or external dependencies are required.
 1. Extract `Group6_SeniorTechHelp_Final.zip` to a local folder.
 2. Open `Group6_SeniorTechHelp_Final/index.html` directly in any modern web browser (Chrome, Edge, Firefox, or Safari).
 
+## Live Website Link
+https://kerfufflee.github.io/Group6_SeniorTechHelp_Final/index.html
+
 ## Known Limitations
 - This is a front-end classroom demonstration; form submissions display a summary on screen and do not store data or send real emails/appointments.
+
+## Project Changes
+Some of the changes we have made that strayed away from the original proposal was removing the screen reader, we just simply didn't have time to complete this. We also wanted to incorporate a few more accessibility settings but we did not get around to it.
