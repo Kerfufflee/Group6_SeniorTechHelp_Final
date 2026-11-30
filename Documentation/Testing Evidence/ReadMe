@@ -1,0 +1,1 @@
+I tested the website using two invalid-input cases. First, I entered a number in the name field instead of a name. The form rejected the input and displayed an error asking for a name without numbers. Second, I selected “In person” but left the address field blank. The form displayed a required-field error and did not submit until an address was entered.
