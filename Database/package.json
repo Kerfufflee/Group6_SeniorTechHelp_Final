@@ -1,0 +1,12 @@
+{
+  "name": "senior-tech-help",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static class-project website with an optional SQLite schema package.",
+  "scripts": {
+    "start": "echo \"Open index.html in a web browser\"",
+    "test": "No automated package-based tests are required for this static site"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
