@@ -1,6 +1,6 @@
 1. What did you build? Introduce the website, intended users, and main features. - Ricardo
 
-2. Why did you build it? Explain the problem or need your website addresses. - Ricardo
+2. Why did you build it? Explain the problem or need your website addresses. - Noah
 
 3. How does it work? Demonstrate a complete user task and explain how the main technologies work together.
 
