@@ -3,6 +3,7 @@ const form = document.getElementById("appointment-form");
 const nameInput = document.getElementById("customer-name");
 const phoneInput = document.getElementById("phone");
 const meetingInput = document.getElementById("meeting-type");
+const addressInput = document.getElementById("address");
 const emailInput = document.getElementById("email");
 const dateInput = document.getElementById("appointment-date");
 const timeInput = document.getElementById("appointment-time");
@@ -22,27 +23,31 @@ function clearConfirmation() {
   confirmation.hidden = true;
   statusMessage.textContent = "";
   statusMessage.className = "message";
-  const summaryIds = ["summary-name", "summary-phone", "summary-type", "summary-email", "summary-date", "summary-time", "summary-problem", "next-step"];
+  const summaryIds = ["summary-name", "summary-phone", "summary-type", "summary-address", "summary-email", "summary-date", "summary-time", "summary-problem", "next-step"];
   for (const id of summaryIds) {
     document.getElementById(id).textContent = "";
   }
 }
 
 function clearValidation() {
-  for (const input of [nameInput, phoneInput, dateInput, problemInput]) {
+  for (const input of [nameInput, phoneInput, addressInput, dateInput, problemInput]) {
     input.setCustomValidity("");
   }
 }
 
 function updateMeetingFields() {
+  const isInPerson = meetingInput.value === "in-person";
   const isVideo = meetingInput.value === "video";
+  document.getElementById("address-field").hidden = !isInPerson;
+  addressInput.required = isInPerson;
+  addressInput.disabled = !isInPerson;
   document.getElementById("email-field").hidden = !isVideo;
   emailInput.required = isVideo;
   emailInput.disabled = !isVideo;
 
   let help = "Choose the option that is most comfortable for you.";
   if (meetingInput.value === "in-person") {
-    help = "A meeting location would be arranged with the team. This demo does not arrange a visit.";
+    help = "Enter the address where you would like to meet. This demo does not arrange a visit.";
   } else if (meetingInput.value === "phone") {
     help = "Choose this for help by phone. You do not need a camera or video-call account.";
   } else if (isVideo) {
@@ -101,6 +106,10 @@ form.addEventListener("submit", function (event) {
     showError("Please tell us what you need help with.", problemInput);
     return;
   }
+  if (meetingInput.value === "in-person" && addressInput.value.trim() === "") {
+    showError("Please enter the meeting address, not just spaces.", addressInput);
+    return;
+  }
 
   // A same-day time must also be in the future.
   const requestedDate = new Date(dateInput.value + "T" + timeInput.value + ":00");
@@ -118,6 +127,9 @@ form.addEventListener("submit", function (event) {
   document.getElementById("summary-name").textContent = nameInput.value.trim();
   document.getElementById("summary-phone").textContent = phoneInput.value.trim();
   document.getElementById("summary-type").textContent = meetingNames[meetingInput.value];
+  document.getElementById("summary-address-label").hidden = meetingInput.value !== "in-person";
+  document.getElementById("summary-address").hidden = meetingInput.value !== "in-person";
+  document.getElementById("summary-address").textContent = meetingInput.value === "in-person" ? addressInput.value.trim() : "";
   document.getElementById("summary-email-label").hidden = meetingInput.value !== "video";
   document.getElementById("summary-email").hidden = meetingInput.value !== "video";
   document.getElementById("summary-email").textContent = meetingInput.value === "video" ? emailInput.value.trim() : "";
