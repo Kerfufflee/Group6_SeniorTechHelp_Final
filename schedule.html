@@ -45,6 +45,12 @@
         </select>
         <p id="meeting-help" role="status">Choose the option that is most comfortable for you.</p>
 
+        <div id="address-field" hidden>
+          <label for="address">Meeting address (required for an in-person meeting)</label>
+          <input id="address" name="address" type="text" maxlength="200" aria-describedby="address-help" disabled>
+          <p id="address-help">Enter the address where you would like to meet. This demo does not arrange a real visit.</p>
+        </div>
+
         <div id="email-field" hidden>
           <label for="email">Email address (required for an online video meeting)</label>
           <input id="email" name="email" type="email" maxlength="120" aria-describedby="email-help" disabled>
@@ -83,6 +89,7 @@
         <dt>Name</dt><dd id="summary-name"></dd>
         <dt>Phone number</dt><dd id="summary-phone"></dd>
         <dt>Meeting type</dt><dd id="summary-type"></dd>
+        <dt id="summary-address-label" hidden>Meeting address</dt><dd id="summary-address" hidden></dd>
         <dt id="summary-email-label" hidden>Email address</dt><dd id="summary-email" hidden></dd>
         <dt>Preferred date</dt><dd id="summary-date"></dd>
         <dt>Preferred time</dt><dd id="summary-time"></dd>
