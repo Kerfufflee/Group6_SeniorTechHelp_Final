@@ -9,4 +9,4 @@
 
 ## Media & Tool Credits
 - **Illustrations (`images/`):** Custom illustrations created for the Senior Tech Help demonstration website.
-- **AI Assistance Disclosure:** AI assistance was used for code review, as a base for the entire projec to ensure all members are working on the same format, and formatting project documentation (`README.md` and `CONTRIBUTIONS.md`).
+- **AI Assistance Disclosure:** AI assistance was used for code review, as a base for the entire project to ensure all members are working with the same format and to ensure everyone is on the same page, and also formatting project documentation (`README.md` and `CONTRIBUTIONS.md`).
