@@ -13,6 +13,6 @@ The interactive appointment form was created using JavaScript, this
 4. How did you test it? Show an example of testing, including invalid input or another relevant error condition.- G
 I tested the website using two invalid-input cases. First, I entered a number in the name field instead of a name. The form rejected the input and displayed an error asking for a name without numbers. Second, I selected “In person” but left the address field blank. The form displayed a required-field error and did not submit until an address was entered.
 
-6. What did you learn? Describe a challenge, how you approached it, and what you would improve next. - Noah
+5. What did you learn? Describe a challenge, how you approached it, and what you would improve next. - Noah
 
-7. What did each member contribute? Each person should explain their own work and be ready to answer a question. - Everyone
+6. What did each member contribute? Each person should explain their own work and be ready to answer a question. - Everyone
