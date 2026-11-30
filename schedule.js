@@ -1,6 +1,7 @@
 // Member 2: Simple appointment form. No data is sent or stored.
 const form = document.getElementById("appointment-form");
 const nameInput = document.getElementById("customer-name");
+const membershipIdInput = document.getElementById("membership-id");
 const phoneInput = document.getElementById("phone");
 const meetingInput = document.getElementById("meeting-type");
 const addressInput = document.getElementById("address");
@@ -23,7 +24,7 @@ function clearConfirmation() {
   confirmation.hidden = true;
   statusMessage.textContent = "";
   statusMessage.className = "message";
-  const summaryIds = ["summary-name", "summary-phone", "summary-type", "summary-address", "summary-email", "summary-date", "summary-time", "summary-problem", "next-step"];
+  const summaryIds = ["summary-name", "summary-membership-id", "summary-phone", "summary-type", "summary-address", "summary-email", "summary-date", "summary-time", "summary-problem", "next-step"];
   for (const id of summaryIds) {
     document.getElementById(id).textContent = "";
   }
@@ -125,6 +126,10 @@ form.addEventListener("submit", function (event) {
   };
   // textContent displays typed information as plain text, not HTML.
   document.getElementById("summary-name").textContent = nameInput.value.trim();
+  const membershipId = membershipIdInput.value.trim();
+  document.getElementById("summary-membership-id-label").hidden = membershipId === "";
+  document.getElementById("summary-membership-id").hidden = membershipId === "";
+  document.getElementById("summary-membership-id").textContent = membershipId;
   document.getElementById("summary-phone").textContent = phoneInput.value.trim();
   document.getElementById("summary-type").textContent = meetingNames[meetingInput.value];
   document.getElementById("summary-address-label").hidden = meetingInput.value !== "in-person";

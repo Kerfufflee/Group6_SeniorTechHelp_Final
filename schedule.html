@@ -32,6 +32,10 @@
         <label for="customer-name">Your name (required)</label>
         <input id="customer-name" name="customer-name" type="text" maxlength="80" required>
 
+        <label for="membership-id">Membership ID (optional)</label>
+        <input id="membership-id" name="membership-id" type="text" maxlength="40" aria-describedby="membership-id-help">
+        <p id="membership-id-help">Leave it blank if you are scheduling to become a member.</p>
+
         <label for="phone">Phone number (required)</label>
         <input id="phone" name="phone" type="tel" inputmode="tel" maxlength="25" aria-describedby="phone-help" required>
         <p id="phone-help">Enter the full phone number, including the area code.</p>
@@ -87,6 +91,7 @@
       <p class="note">No real appointment has been booked. No message has been sent. Please review your example details below.</p>
       <dl>
         <dt>Name</dt><dd id="summary-name"></dd>
+        <dt id="summary-membership-id-label" hidden>Membership ID</dt><dd id="summary-membership-id" hidden></dd>
         <dt>Phone number</dt><dd id="summary-phone"></dd>
         <dt>Meeting type</dt><dd id="summary-type"></dd>
         <dt id="summary-address-label" hidden>Meeting address</dt><dd id="summary-address" hidden></dd>
