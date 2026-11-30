@@ -2,7 +2,7 @@
 
 2. Why did you build it? Explain the problem or need your website addresses. - Noah
 
-3. How does it work? Demonstrate a complete user task and explain how the main technologies work together.
+3. How does it work? Demonstrate a complete user task and explain how the main technologies work together. - Ricardo/G
 
 4. How did you test it? Show an example of testing, including invalid input or another relevant error condition.
 
